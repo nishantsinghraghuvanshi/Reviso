@@ -1,0 +1,193 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXFileReference section */
+		081E1315F6D54EC48E5479E2 /* Reviso.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Reviso.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		081E1315F6D54EC48E5479E3 /* Reviso */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Reviso;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		081E1315F6D54EC48E5479E4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		081E1315F6D54EC48E5479E5 = {
+			isa = PBXGroup;
+			children = (
+				081E1315F6D54EC48E5479E3 /* Reviso */,
+				081E1315F6D54EC48E5479E6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		081E1315F6D54EC48E5479E6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				081E1315F6D54EC48E5479E2 /* Reviso.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		081E1315F6D54EC48E5479E7 /* Reviso */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 081E1315F6D54EC48E5479EE /* Build configuration list for PBXNativeTarget "Reviso" */;
+			buildPhases = (
+				081E1315F6D54EC48E5479E8 /* Sources */,
+				081E1315F6D54EC48E5479E4 /* Frameworks */,
+				081E1315F6D54EC48E5479E9 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (
+				081E1315F6D54EC48E5479E3 /* Reviso */,
+			);
+			name = Reviso;
+			productName = Reviso;
+			productReference = 081E1315F6D54EC48E5479E2 /* Reviso.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		081E1315F6D54EC48E5479EA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2620;
+			};
+			buildConfigurationList = 081E1315F6D54EC48E5479EB /* Build configuration list for PBXProject "Reviso" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = 081E1315F6D54EC48E5479E5;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 081E1315F6D54EC48E5479E6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				081E1315F6D54EC48E5479E7 /* Reviso */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		081E1315F6D54EC48E5479E9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		081E1315F6D54EC48E5479E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		081E1315F6D54EC48E5479EC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				EXCLUDED_SOURCE_FILE_NAMES = .gitkeep;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		081E1315F6D54EC48E5479ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				EXCLUDED_SOURCE_FILE_NAMES = .gitkeep;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		081E1315F6D54EC48E5479EF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.reviso.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		081E1315F6D54EC48E5479F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.reviso.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		081E1315F6D54EC48E5479EB /* Build configuration list for PBXProject "Reviso" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				081E1315F6D54EC48E5479EC /* Debug */,
+				081E1315F6D54EC48E5479ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		081E1315F6D54EC48E5479EE /* Build configuration list for PBXNativeTarget "Reviso" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				081E1315F6D54EC48E5479EF /* Debug */,
+				081E1315F6D54EC48E5479F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 081E1315F6D54EC48E5479EA /* Project object */;
+}
