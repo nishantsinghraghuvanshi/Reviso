@@ -1,0 +1,24 @@
+# Replace the placeholders with GitHub usernames or team slugs, then uncomment the entries.
+
+# Person 1
+# /Reviso/App/ <person-1>
+# /Reviso/Features/Dashboard/ <person-1>
+# /Reviso/Features/Authentication/ <person-1>
+# /Reviso/Features/Profile/ <person-1>
+# /Reviso/Core/Store/AppStore.swift <person-1>
+# /Reviso/Core/Store/AppStore+Profile.swift <person-1>
+
+# Person 2
+# /Reviso/Features/Library/ <person-2>
+# /Reviso/Core/Store/AppStore+Library.swift <person-2>
+# /Reviso/Core/Store/AppStore+Notes.swift <person-2>
+# /Tests/LibraryTests/ <person-2>
+
+# Person 3
+# /Reviso/Features/Practice/ <person-3>
+# /Reviso/Core/Store/AppStore+Practice.swift <person-3>
+# /Tests/PracticeTests/ <person-3>
+
+# Person 4
+# /Reviso/Features/Buddy/ <person-4>
+# /Tests/BuddyTests/ <person-4>

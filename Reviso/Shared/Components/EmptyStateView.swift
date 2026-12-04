@@ -1,6 +1,6 @@
 import SwiftUI
 
-struct FeaturePlaceholderView: View {
+struct EmptyStateView: View {
     let title: LocalizedStringKey
     let systemImage: String
     let description: LocalizedStringKey

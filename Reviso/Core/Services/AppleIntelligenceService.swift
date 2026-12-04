@@ -1,7 +1,7 @@
 import Foundation
 import FoundationModels
 
-struct AppleIntelligenceService {
+struct AppleIntelligenceService: AIServiceProtocol {
     enum GenerationError: LocalizedError {
         case modelUnavailable
 

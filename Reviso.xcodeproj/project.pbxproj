@@ -7,7 +7,18 @@
 
 /* Begin PBXFileReference section */
 		081E1315F6D54EC48E5479E2 /* Reviso.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Reviso.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		081E1315F6D54EC48E5479F1 /* RevisoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RevisoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXContainerItemProxy section */
+		081E1315F6D54EC48E5479FA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 081E1315F6D54EC48E5479EA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 081E1315F6D54EC48E5479E7;
+			remoteInfo = Reviso;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		081E1315F6D54EC48E5479E3 /* Reviso */ = {
@@ -15,10 +26,21 @@
 			path = Reviso;
 			sourceTree = "<group>";
 		};
+		081E1315F6D54EC48E5479F2 /* Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Tests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		081E1315F6D54EC48E5479E4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		081E1315F6D54EC48E5479F5 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = ();
@@ -31,6 +53,7 @@
 			isa = PBXGroup;
 			children = (
 				081E1315F6D54EC48E5479E3 /* Reviso */,
+				081E1315F6D54EC48E5479F2 /* Tests */,
 				081E1315F6D54EC48E5479E6 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -39,6 +62,7 @@
 			isa = PBXGroup;
 			children = (
 				081E1315F6D54EC48E5479E2 /* Reviso.app */,
+				081E1315F6D54EC48E5479F1 /* RevisoTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -64,6 +88,26 @@
 			productReference = 081E1315F6D54EC48E5479E2 /* Reviso.app */;
 			productType = "com.apple.product-type.application";
 		};
+		081E1315F6D54EC48E5479F3 /* RevisoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 081E1315F6D54EC48E5479F7 /* Build configuration list for PBXNativeTarget "RevisoTests" */;
+			buildPhases = (
+				081E1315F6D54EC48E5479F4 /* Sources */,
+				081E1315F6D54EC48E5479F5 /* Frameworks */,
+				081E1315F6D54EC48E5479F6 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = (
+				081E1315F6D54EC48E5479FB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				081E1315F6D54EC48E5479F2 /* Tests */,
+			);
+			name = RevisoTests;
+			productName = RevisoTests;
+			productReference = 081E1315F6D54EC48E5479F1 /* RevisoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -72,6 +116,11 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					081E1315F6D54EC48E5479F3 = {
+						TestTargetID = 081E1315F6D54EC48E5479E7;
+					};
+				};
 			};
 			buildConfigurationList = 081E1315F6D54EC48E5479EB /* Build configuration list for PBXProject "Reviso" */;
 			developmentRegion = en;
@@ -84,12 +133,19 @@
 			projectRoot = "";
 			targets = (
 				081E1315F6D54EC48E5479E7 /* Reviso */,
+				081E1315F6D54EC48E5479F3 /* RevisoTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		081E1315F6D54EC48E5479E9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		081E1315F6D54EC48E5479F6 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = ();
@@ -104,7 +160,21 @@
 			files = ();
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		081E1315F6D54EC48E5479F4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		081E1315F6D54EC48E5479FB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 081E1315F6D54EC48E5479E7 /* Reviso */;
+			targetProxy = 081E1315F6D54EC48E5479FA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		081E1315F6D54EC48E5479EC /* Debug */ = {
@@ -166,6 +236,34 @@
 			};
 			name = Release;
 		};
+		081E1315F6D54EC48E5479F8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.reviso.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Reviso.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Reviso";
+			};
+			name = Debug;
+		};
+		081E1315F6D54EC48E5479F9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.reviso.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Reviso.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Reviso";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -183,6 +281,15 @@
 			buildConfigurations = (
 				081E1315F6D54EC48E5479EF /* Debug */,
 				081E1315F6D54EC48E5479F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		081E1315F6D54EC48E5479F7 /* Build configuration list for PBXNativeTarget "RevisoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				081E1315F6D54EC48E5479F8 /* Debug */,
+				081E1315F6D54EC48E5479F9 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

@@ -9,7 +9,7 @@ struct LibraryView: View {
         }
         .overlay {
             if store.subjects.isEmpty {
-                FeaturePlaceholderView(
+                EmptyStateView(
                     title: "No Subjects",
                     systemImage: "books.vertical",
                     description: "Your subjects will appear here."
