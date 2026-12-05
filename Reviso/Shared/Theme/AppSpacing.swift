@@ -1,7 +1,6 @@
-import CoreGraphics
+import SwiftUI
 
 enum AppSpacing {
-    static let small: CGFloat = 8
-    static let medium: CGFloat = 16
-    static let large: CGFloat = 24
+    /// Side margin used by every top-level screen.
+    static func screenMargin(isCompact: Bool) -> CGFloat { isCompact ? 20 : 36 }
 }

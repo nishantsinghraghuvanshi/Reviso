@@ -1,13 +1,30 @@
 import Foundation
+import SwiftUI
 
-struct MindMapDocument: Identifiable, Codable, Equatable, Sendable {
-    struct Node: Identifiable, Codable, Equatable, Sendable {
-        var id: UUID = UUID()
-        var title: String
-        var children: [Node] = []
-    }
+struct MindMapSubtopic: Identifiable, Hashable, Codable {
+    let id: UUID
+    var title: String
+    var detail: String
+}
 
-    var id: UUID = UUID()
-    var chapterID: ChapterItem.ID
-    var root: Node
+struct MindMapBranch: Identifiable, Hashable, Codable {
+    let id: UUID
+    var title: String
+    var isIncluded: Bool = true
+    var subtopics: [MindMapSubtopic]
+}
+
+struct MindMapDocument: Identifiable, Hashable, Codable {
+    let id: UUID
+    let chapterID: String
+    var title: String
+    var sourceDocumentName: String
+    var rootConcept: String
+    var branches: [MindMapBranch]
+    let createdAt: Date
+    // Optional fields keep maps saved before hierarchical maps fully decodable.
+    var conceptTree: MindMapNode? = nil
+    var generationNotes: [String]? = nil
+    var sourceDocumentID: UUID? = nil
+    var generationVersion: Int? = nil
 }
